@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Pensión — Introducción</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/risk.css">
+  <link rel="stylesheet" href="css/closing.css">
+</head>
+<body>
+  <header class="flag-navbar" aria-label="Bandera de Colombia fija">
+    <span></span><span></span><span></span>
+  </header>
+  <header class="regime-navbar" id="regime-navbar" aria-label="Resumen de los regímenes pensionales" hidden>
+    <div class="nav-regime">
+      <p><strong>RPM</strong> (Régimen de Prima Media con Prestación Definida)</p>
+      <b>Régimen Público</b>
+    </div>
+    <div class="nav-regime">
+      <p><strong>RAIS</strong> (Régimen de Ahorro Individual con Solidaridad)</p>
+      <b>Régimen Privado</b>
+    </div>
+  </header>
+  <aside class="history-summary" id="history-summary" hidden aria-labelledby="summary-title">
+    <h2 id="summary-title" class="summary-title">Asuntos relevantes</h2>
+    <div class="summary-entry" id="summary-1990"><strong>1990 · Pensión de vejez</strong>
+    <small>Decreto 758 · Acuerdo 049, art. 12</small>
+    <div>👩 55 años · 👨 60 años</div>
+    <div><b>500</b> semanas en los 20 años previos a la edad, o <b>1.000</b> en cualquier tiempo.</div></div>
+    <div class="summary-entry" id="summary-1993" hidden>
+      <strong>1993 · Pensión de vejez</strong><small>Ley 100 · Art. 33</small>
+      <div>👩 55 años · 👨 60 años</div><div class="future-age">Desde 2014: 👩 57 · 👨 62</div>
+      <div><b>1.000</b> semanas en cualquier tiempo.</div>
+    </div>
+    <div class="summary-entry" id="summary-2003" hidden>
+      <strong>2003 · Ley 797</strong>
+      <div class="summary-pension"><b>Vejez ordinaria</b><small>Art. 9 · Art. 33</small><div>👩 55 → 57 · 👨 60 → 62 (2014)</div><div>1.000 → 1.300 semanas (2015)</div></div>
+      <div class="summary-pension"><b>Anticipada por discapacidad</b><small>Art. 33, par. 4, inc. 1</small><div>55 años · 1.000 semanas · deficiencia ≥ 50 %</div></div>
+      <div class="summary-pension"><b>Por hijo con discapacidad</b><small>Art. 33, par. 4, inc. 2</small><div>Cualquier edad · mínimo de semanas RPM · dependencia económica del hijo con invalidez calificada.</div></div>
+    </div>
+    <div class="summary-entry" id="summary-2012" hidden><strong>2012 · Pensión familiar</strong><small>Ley 1580 · arts. 151 B y 151 C</small><div>Más de 5 años de convivencia · afiliación al mismo régimen.</div><div>RPM: suma de semanas; 25 % individual a los 45 años. RAIS: capital conjunto o garantía mínima.</div></div>
+    <div class="summary-entry" id="summary-2023" hidden><strong>2023 · Sentencia C-197</strong><small>Corte Constitucional · RPM</small><div>Igualdad pensional de las mujeres. RPM: 57 años y 1.250 semanas en 2026; regla supletiva: −25 cada año hasta 1.000 en 2036.</div><div>Familiar (dos mujeres): 1.250 conjuntas si se aplica el mínimo femenino (interpretación del art. 151 C).</div><div>Madre de hijo con discapacidad: mínimo RPM; 1.250 en 2026 por remisión normativa.</div></div>
+    <div class="summary-entry" id="summary-risk" hidden><strong>Alto riesgo · Decreto 2090/03</strong><small>RPM · Arts. 3–6 y 8</small><div>55 años · 700 semanas especiales · mínimo general de semanas · +10 puntos a cargo del empleador.</div><div>−1 año por 60 semanas especiales adicionales al mínimo general, hasta 50 años.</div><div>Prórroga a 2024; continuidad excepcional por Decreto 1435/25 y medida cautelar reportada en octubre de 2026.</div></div>
+  </aside>
+  <button type="button" id="home-button" class="home-button">Volver al inicio</button>
+
+  <main>
+    <section class="stage" id="stage" aria-labelledby="title">
+      <h1 id="title">Pensión en Colombia</h1>
+      <p class="presentation-author">Por C. Andrés Mogollón</p>
+      <button id="reveal" type="button" aria-expanded="false" aria-controls="paths choices">¿Qué es, para qué y por qué?</button>
+
+      <div class="paths" id="paths" hidden aria-hidden="true">
+        <svg viewBox="0 0 700 82" role="presentation">
+          <path class="path-line" pathLength="1" d="M350 0 C350 28 116 25 116 78"></path>
+          <path class="path-line" pathLength="1" d="M350 0 C350 30 350 48 350 78"></path>
+          <path class="path-line" pathLength="1" d="M350 0 C350 28 584 25 584 78"></path>
+        </svg>
+      </div>
+
+      <div class="choices" id="choices" hidden aria-live="polite">
+        <div class="choice"><span><b>1.</b> Prestación Obligatoria</span></div>
+        <div class="choice"><span><b>2.</b> Protección Vitalicia</span></div>
+        <div class="choice"><span><b>3.</b> Ante el desgaste del día a día en el trabajo</span></div>
+      </div>
+
+      <div class="next-row" id="next-row" hidden>
+        <button type="button" id="ok">
+          <span>Veamos</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M2.5 12s3.4-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.4 6.5-9.5 6.5S2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="comparison" id="comparison" aria-labelledby="comparison-title" hidden>
+      <h2 id="comparison-title">Dos caminos pensionales</h2>
+
+      <div class="regimes">
+        <article class="regime-card">
+          <div class="regime-card-top">
+            <header>
+              <p class="eyebrow">RPM · Colpensiones</p>
+              <h3>Fondo común</h3>
+              <p>Edad y semanas</p>
+            </header>
+            <svg class="illustration" viewBox="0 0 220 130" role="img" aria-label="Monedas reunidas en un fondo común">
+              <ellipse cx="110" cy="97" rx="58" ry="20" fill="#a6d4c0" stroke="#578d74" stroke-width="4"></ellipse>
+              <path d="M52 78v18c0 11 26 20 58 20s58-9 58-20V78" fill="#79b69a" stroke="#578d74" stroke-width="4"></path>
+              <ellipse cx="110" cy="78" rx="58" ry="20" fill="#b8e0cd" stroke="#578d74" stroke-width="4"></ellipse>
+              <path d="M67 54v16c0 10 19 18 43 18s43-8 43-18V54" fill="#81bd9f" stroke="#578d74" stroke-width="4"></path>
+              <ellipse cx="110" cy="54" rx="43" ry="16" fill="#c8ead9" stroke="#578d74" stroke-width="4"></ellipse>
+              <path d="M77 31v13c0 8 15 15 33 15s33-7 33-15V31" fill="#91c9ab" stroke="#578d74" stroke-width="4"></path>
+              <ellipse cx="110" cy="31" rx="33" ry="13" fill="#d9f1e5" stroke="#578d74" stroke-width="4"></ellipse>
+            </svg>
+          </div>
+          <div class="card-points">
+            <div class="card-point"><strong>Funciona así:</strong>se deben cumplir la edad y las semanas exigidas.</div>
+            <div class="card-point"><strong>Rendimientos:</strong>los aportes y sus rendimientos integran el fondo común, no una cuenta personal.</div>
+          </div>
+        </article>
+
+        <article class="regime-card rais">
+          <div class="regime-card-top">
+            <header>
+              <p class="eyebrow">RAIS · Fondos privados</p>
+              <h3>Cuenta individual</h3>
+              <p>Capital o garantía mínima</p>
+            </header>
+            <svg class="illustration" viewBox="0 0 220 130" role="img" aria-label="Cuenta individual representada por una billetera con dinero">
+              <path d="m49 40 111-14 13 17-112 14z" fill="#70a9bf" stroke="#28617b" stroke-width="4" stroke-linejoin="round"></path>
+              <rect x="45" y="47" width="132" height="71" rx="14" fill="#286d8b" stroke="#1e536c" stroke-width="4"></rect>
+              <path d="M45 64h132" stroke="#9ac5d3" stroke-width="5"></path>
+              <rect x="128" y="71" width="62" height="34" rx="10" fill="#1f5874" stroke="#1e536c" stroke-width="4"></rect>
+              <circle cx="149" cy="88" r="5" fill="#d8eaf0"></circle>
+              <text x="89" y="100" fill="#fff" font-size="37" font-family="system-ui, sans-serif" font-weight="700">$</text>
+            </svg>
+          </div>
+          <div class="card-points">
+            <div class="card-point"><strong>Funciona así:</strong>capital suficiente para financiar una mesada superior al 110 % del SMLMV, según la expectativa de vida; si no alcanza, puede aplicar la garantía mínima al reunir sus requisitos.</div>
+            <div class="card-point"><strong>Rendimientos:</strong>se abonan a la cuenta individual.</div>
+          </div>
+        </article>
+      </div>
+      <div class="pin-row">
+        <button type="button" id="pin-regimes" class="pin-button" aria-label="Fijar los regímenes y continuar" title="Fijar los regímenes y continuar">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M8 3h8v2l-1 1v5l3 3v1h-5v6l-1 1-1-1v-6H6v-1l3-3V6L8 5V3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <p class="comparison-note">La garantía de pensión mínima tiene requisitos propios cuando el capital individual no alcanza. En el RPM, los aportes y sus rendimientos se administran como fondo común.</p>
+    </section>
+
+    <section class="start-screen" id="start-screen" aria-label="Inicio de la presentación" hidden>
+      <button type="button" id="start-button" class="start-button" aria-label="Iniciar la presentación" title="Iniciar la presentación">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13L19 12 8 5.5Z" fill="currentColor"/></svg>
+      </button>
+    </section>
+    <section class="history" id="history" aria-label="Historia de la pensión" hidden>
+      <div class="history-event stop-left">
+        <button type="button" class="history-date" id="date-1990" aria-expanded="false" aria-controls="history-content"><span class="history-dot" aria-hidden="true"></span><time datetime="1990-04-11">11 de abril de 1990</time></button>
+        <div class="history-content" id="history-content" hidden>
+          <div class="history-heading"><h2>Decreto 758 del Gobierno Virgilio Barco Vargas</h2></div>
+          <button class="history-toggle" id="show-ages" aria-expanded="false" aria-controls="age-table">Ver requisitos <span aria-hidden="true">⌄</span></button>
+          <div id="age-table" hidden>
+            <table class="age-table" aria-label="Edades mínimas de pensión">
+              <thead><tr><th scope="col"><span class="person" aria-hidden="true">👩</span>Mujer</th><th scope="col"><span class="person" aria-hidden="true">👨</span>Hombre</th></tr></thead>
+              <tbody><tr><td>55 años</td><td>60 años</td></tr></tbody>
+            </table>
+            <button class="weeks-arrow" id="show-weeks" aria-label="Mostrar semanas cotizadas" aria-expanded="false" aria-controls="weeks-panel">↓</button>
+            <div class="weeks-panel" id="weeks-panel" hidden>
+              <h3>Semanas cotizadas</h3>
+              <div class="week-options"><div><strong>500</strong><span>En los 20 años anteriores a cumplir la edad</span></div><span class="or">o</span><div><strong>1.000</strong><span>En cualquier tiempo</span></div></div>
+              <small>Acuerdo 049 de 1990, artículo 12, aprobado por el Decreto 758 de 1990.</small>
+            </div>
+          </div>
+          <div class="continue-row" id="continue-row" hidden><button type="button" class="continue-button" id="continue-1990"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h12l4 4v14H3V3h2Z"/><path d="M7 3v7h10V3M7 21v-7h10v7"/></svg><span>Guardar</span></button></div>
+        </div>
+        <button type="button" class="next-stop" id="next-stop" hidden>Próxima parada <svg class="next-foot-icon" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></button>
+      </div>
+      <div class="footstep-trail" id="footstep-trail" hidden aria-hidden="true">
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+        <span><svg viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></span>
+      </div>
+      <div class="history-event second-event stop-right" id="event-1993" hidden>
+        <button type="button" class="history-date" id="date-1993" aria-expanded="false" aria-controls="content-1993"><span class="history-dot" aria-hidden="true"></span><time datetime="1993-12-23">23 de diciembre de 1993</time></button>
+        <div class="history-content" id="content-1993" hidden>
+          <h2>Ley 100 de 1993 del Gobierno César Gaviria Trujillo</h2>
+          <button class="history-toggle" id="show-ages-1993" type="button" aria-expanded="false" aria-controls="age-table-1993">Ver requisitos <span aria-hidden="true">⌄</span></button>
+          <div id="age-table-1993" class="second-requirements" hidden>
+            <small>RPM · Artículo 33, texto original</small>
+            <table class="age-table" aria-label="Edades mínimas originales de la Ley 100"><thead><tr><th scope="col"><span class="person" aria-hidden="true">👩</span>Mujer</th><th scope="col"><span class="person" aria-hidden="true">👨</span>Hombre</th></tr></thead><tbody><tr><td>55 años <span class="future-age">(57 años desde 2014, art. 33)</span></td><td>60 años <span class="future-age">(62 años desde 2014, art. 33)</span></td></tr></tbody></table>
+            <button type="button" class="weeks-arrow" id="show-weeks-1993" aria-expanded="false" aria-controls="weeks-1993" aria-label="Mostrar semanas">↓</button>
+            <div class="weeks-panel" id="weeks-1993" hidden><h3>Semanas cotizadas</h3><div class="week-options single-option"><div><strong>1.000</strong><span>En cualquier tiempo (regla original)</span></div></div></div>
+          </div>
+          <div class="continue-row" id="continue-row-1993" hidden><button type="button" class="continue-button" id="continue-1993"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h12l4 4v14H3V3h2Z"/><path d="M7 3v7h10V3M7 21v-7h10v7"/></svg><span>Guardar</span></button></div>
+        </div>
+        <button type="button" class="next-stop" id="next-stop-1993" hidden>Próxima parada <svg class="next-foot-icon" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></button>
+      </div>
+      <div class="footstep-trail reverse" id="trail-2003" hidden aria-hidden="true"></div>
+      <div class="history-event stop-left" id="event-2003" hidden>
+        <button type="button" class="history-date" id="date-2003" aria-expanded="false" aria-controls="content-2003"><span class="history-dot" aria-hidden="true"></span><time datetime="2003-01-29">29 de enero de 2003</time></button>
+        <div class="history-content" id="content-2003" hidden>
+          <h2>Ley 797 de 2003 del Gobierno Álvaro Uribe Vélez</h2>
+          <button class="history-toggle" type="button" id="show-ages-2003" aria-expanded="false" aria-controls="age-table-2003">Ver requisitos <span aria-hidden="true">⌄</span></button>
+          <div class="special-layout">
+          <div id="age-table-2003" class="second-requirements" hidden>
+            <small>RPM · Artículo 9, modifica el artículo 33</small>
+            <table class="age-table"><thead><tr><th><span class="person" aria-hidden="true">👩</span>Mujer</th><th><span class="person" aria-hidden="true">👨</span>Hombre</th></tr></thead><tbody><tr><td>55 años <span class="future-age">(57 años desde 2014)</span></td><td>60 años <span class="future-age">(62 años desde 2014)</span></td></tr></tbody></table>
+            <button type="button" class="weeks-arrow" id="show-weeks-2003" aria-expanded="false" aria-controls="weeks-2003" aria-label="Mostrar semanas">↓</button>
+            <div class="weeks-panel" id="weeks-2003" hidden><h3>Semanas cotizadas</h3><div class="week-options progression"><div><strong>1.000</strong><span>2003–2004</span></div><div><strong>1.050</strong><span>2005</span></div><div><strong>1.300</strong><span>2015</span></div></div><small>Desde 2006: aumento de 25 semanas cada año hasta 2015.</small></div>
+
+          </div>
+            <div class="special-actions" id="special-actions" hidden>
+              <button type="button" id="show-deficiency" aria-expanded="false" aria-controls="deficiency-card"><span aria-hidden="true">♿</span> Pensión anticipada por discapacidad</button>
+              <button type="button" id="show-child" aria-expanded="false" aria-controls="child-card"><svg class="care-icon" viewBox="0 0 44 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="5" r="3" fill="currentColor" stroke="none"/><path d="M10 10v12m-5 8 5-8 5 8M10 10l-5 9m5-9 8 7"/><circle cx="29" cy="8" r="3" fill="currentColor" stroke="none"/><path d="M29 13v7h7l3 7m-10-10h7"/><circle cx="27" cy="24" r="6"/></g></svg> Pensión especial por hijo con discapacidad</button>
+              <button type="button" class="continue-button" id="continue-2003"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h12l4 4v14H3V3h2Z"/><path d="M7 3v7h10V3M7 21v-7h10v7"/></svg><span>Guardar</span></button>
+            </div>
+          <div class="special-branches" id="special-branches" hidden>
+            <article class="special-card" id="deficiency-card" hidden>
+              <h3>Pensión anticipada por discapacidad</h3>
+              <p class="special-subtitle">Pensión de vejez anticipada por deficiencia</p>
+              <div class="special-stats"><div><strong>55</strong><span>años · ambos sexos</span></div><div><strong>1.000</strong><span>semanas</span></div><div><strong>≥ 50 %</strong><span>deficiencia</span></div></div>
+              <p>La calificación corresponde a la deficiencia física, psíquica o sensorial, no a la pérdida global de capacidad laboral.</p>
+              <small>Art. 33, par. 4, inc. 1 (Ley 100), modificado por el art. 9 de la Ley 797/2003. T-326/2015.</small>
+            </article>
+            <article class="special-card child-card" id="child-card" hidden>
+              <h3>Pensión especial por hijo con discapacidad</h3>
+              <div class="special-stats"><div><strong>Cualquiera</strong><span>edad del padre o madre</span></div><div><strong>Mínimo RPM</strong><span>semanas exigidas para vejez</span></div></div>
+              <p>Hijo con invalidez física o mental debidamente calificada y dependencia económica. Sin límite de edad del hijo.</p>
+              <p class="special-subtitle">En 2003: 1.000 semanas; el requisito cambia con el mínimo del RPM. Aplica también a afiliados del RAIS.</p>
+              <small>Art. 33, par. 4, inc. 2 (Ley 100), modificado por el art. 9 de la Ley 797/2003. C-227/2004, C-989/2006 y C-758/2014.</small>
+            </article>
+          </div>
+          </div>
+        </div>
+        <button type="button" class="next-stop" id="next-stop-2003" hidden>Próxima parada <svg class="next-foot-icon" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></button>
+      </div>
+      <div class="footstep-trail" id="trail-2012" hidden aria-hidden="true"></div>
+      <div class="history-event stop-right" id="event-2012" hidden>
+        <button type="button" class="history-date" id="date-2012" aria-expanded="false" aria-controls="content-2012"><span class="history-dot" aria-hidden="true"></span><time datetime="2012-10-01">1 de octubre de 2012</time></button>
+        <div class="history-content" id="content-2012" hidden>
+          <h2>Ley 1580 de 2012 del Gobierno Juan Manuel Santos Calderón</h2>
+          <button class="history-toggle" type="button" id="show-ages-2012" aria-expanded="false" aria-controls="age-table-2012">Ver requisitos <span aria-hidden="true">⌄</span></button>
+          <div class="second-requirements" id="age-table-2012" hidden>
+            <small>Pensión familiar · Arts. 151 A, B y C de la Ley 100</small>
+            <div class="weeks-panel"><div class="week-options single-option"><div><strong>👫 + 👬 + 👭</strong><span>Más de 5 años de relación o convivencia · mismo régimen · ambos con edad legal y sin pensión individual</span></div></div></div>
+            <button type="button" class="weeks-arrow" id="show-weeks-2012" aria-expanded="false" aria-controls="weeks-2012" aria-label="Mostrar requisitos por régimen">↓</button>
+            <div class="weeks-panel family-comparison" id="weeks-2012" hidden>
+              <div><strong>RPM</strong><p>Suma del mínimo de semanas de vejez; 25 % individual a los 45 años y clasificación Sisbén exigida.</p></div>
+              <div><strong>RAIS</strong><p>Capital conjunto suficiente o semanas sumadas para la garantía mínima (art. 65).</p></div>
+              <small>Arts. 151 B y 151 C · Ley 1580/2012. <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49622" target="_blank" rel="noopener">Consultar ley</a></small>
+            </div>
+          </div>
+          <div class="continue-row" id="continue-row-2012" hidden><button type="button" class="continue-button" id="continue-2012"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h12l4 4v14H3V3h2Z"/><path d="M7 3v7h10V3M7 21v-7h10v7"/></svg><span>Guardar</span></button></div>
+        </div>
+        <button type="button" class="next-stop" id="next-stop-2012" hidden>Próxima parada <svg class="next-foot-icon" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12C2 7 7 5 12 7S18 5 23 4C29 3 34 7 34 12S29 20 23 19 16 15 12 17 2 17 2 12Z" fill="currentColor"/><circle cx="39" cy="4" r="3.8" fill="currentColor"/><circle cx="40" cy="10" r="3" fill="currentColor"/><circle cx="39" cy="16" r="2.5" fill="currentColor"/><circle cx="35" cy="21" r="2" fill="currentColor"/></svg></button>
+      </div>
+      <div class="footstep-trail reverse" id="trail-2023" hidden aria-hidden="true"></div>
+      <div class="history-event stop-left" id="event-2023" hidden>
+        <button type="button" class="history-date" id="date-2023" aria-expanded="false" aria-controls="content-2023"><span class="history-dot" aria-hidden="true"></span><time datetime="2023-06-01">1 de junio de 2023</time><span class="goal-label">META</span></button>
+        <div class="history-content" id="content-2023" hidden>
+          <h2>Sentencia C-197 de 2023 · Corte Constitucional</h2>
+          <button class="history-toggle" type="button" id="show-ages-2023" aria-expanded="false" aria-controls="age-table-2023">Ver decisión <span aria-hidden="true">⌄</span></button>
+          <div class="goal-layout">
+          <div class="second-requirements" id="age-table-2023" hidden>
+            <small>Igualdad material en la pensión de vejez del RPM</small>
+            <div class="weeks-panel"><p class="decision-copy">La Corte declaró inconstitucional la exigencia de 1.300 semanas para las mujeres. Difirió los efectos hasta el 31 de diciembre de 2025.</p><div class="week-options single-option"><div><strong>1.250</strong><span>semanas en 2026, si no se adopta un régimen con enfoque de género</span></div></div></div>
+            <button type="button" class="weeks-arrow" id="show-weeks-2023" aria-expanded="false" aria-controls="weeks-2023" aria-label="Mostrar reducción gradual">↓</button>
+            <div class="weeks-panel" id="weeks-2023" hidden><h3>Calendario supletivo de la sentencia</h3><div class="week-options progression"><div><strong>1.250</strong><span>2026</span></div><div><strong>−25</strong><span>cada año desde 2027</span></div><div><strong>1.000</strong><span>2036</span></div></div><small>Sentencia C-197/2023, parte resolutiva. <a href="https://www.corteconstitucional.gov.co/relatoria/2023/c-197-23.htm" target="_blank" rel="noopener">Consultar sentencia</a></small></div>
+          </div>
+          <div class="continue-row" id="continue-row-2023" hidden><button type="button" id="show-impact-2023" aria-expanded="false" aria-controls="impact-2023">¿Qué cambió?</button></div>
+          <div class="impact-panel" id="impact-2023" hidden>
+            <div class="impact-heading"><h3>¿Qué cambió para las mujeres?</h3><button type="button" class="continue-button" id="continue-2023"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h12l4 4v14H3V3h2Z"/><path d="M7 3v7h10V3M7 21v-7h10v7"/></svg><span>Guardar</span></button></div>
+            <div class="impact-cards">
+              <article class="impact-card"><h4>👩 Pensión ordinaria · RPM</h4><div class="impact-value"><strong>57 años</strong><strong>1.250 semanas</strong></div><p>En 2026; disminuyen 25 por año desde 2027 hasta 1.000 en 2036.</p><small>C-197/2023 · art. 33</small></article>
+              <article class="impact-card"><h4>👭 Pensión familiar · RPM</h4><div class="impact-value"><strong>1.250</strong><span>semanas conjuntas (2026)</span></div><p>Para dos mujeres, si se aplica el mínimo femenino a la suma. Es una interpretación derivada; no un mandato expreso de C-197.</p><small>Ley 1580/2012 · art. 151 C</small></article>
+              <article class="impact-card"><h4>♿ Pensión por hijo con discapacidad</h4><div class="impact-value"><strong>1.250</strong><span>semanas de la madre en 2026</span></div><p>Sin edad mínima; remite al mínimo de vejez del RPM, incluso en RAIS. Su aplicación deriva de dicha remisión.</p><small>Art. 33, par. 4 · T-554/2015</small></article>
+            </div>
+          </div>
+
+          </div>
+        </div>
+          <div class="risk-bridge" id="risk-bridge" hidden>
+
+            <button type="button" class="continue-button" id="risk-but">Pero…</button>
+          </div>
+          <div class="risk-teaser" id="risk-teaser" hidden>
+            <svg class="mine-scene" viewBox="0 0 380 200" role="img" aria-label="Tres mineros entrando a una mina con piedras que caen">
+              <rect width="380" height="200" rx="16" fill="#eff4f8"/>
+              <path d="M0 170H380V200H0Z" fill="#b8af9b"/>
+              <path d="M120 172 150 104 177 85 205 24 248 43 285 16 325 59 367 74 380 172Z" fill="#747a81"/>
+              <path d="M193 172V124Q193 81 250 81Q303 81 303 124V172Z" fill="#272e35"/>
+              <path d="M187 172V124Q187 75 250 75Q309 75 309 124V172" fill="none" stroke="#a18e70" stroke-width="12"/>
+              <path d="M310 50l-12 18 16 11-9 17M214 31l9 19-11 13" fill="none" stroke="#4e565f" stroke-width="3"/>
+              <g class="mine-rock r1"><path d="m240 50 11-3 8 9-5 10-12-2Z" fill="#535d66"/></g>
+              <g class="mine-rock r2"><path d="m274 33 10 2 4 12-12 4-7-9Z" fill="#575f66"/></g>
+              <g class="mine-rock r3"><path d="m305 48 7-3 8 8-4 9-9-2Z" fill="#535d66"/></g>
+              <defs>
+                <g id="miner-figure">
+                  <ellipse cx="54" cy="175" rx="22" ry="4" fill="#807b6f" opacity=".45"/>
+                  <g class="miner-leg"><path d="M55 141l-9 30h-8" fill="none" stroke="#23384c" stroke-width="9" stroke-linecap="round"/></g>
+                  <g class="miner-leg back-leg"><path d="M60 141l10 30h8" fill="none" stroke="#23384c" stroke-width="9" stroke-linecap="round"/></g>
+                  <path d="M43 105h24l6 38H40Z" fill="#e5a92c"/><path d="M48 107v30m14-30v30" stroke="#f7e6a0" stroke-width="4"/>
+                  <circle cx="55" cy="91" r="12" fill="#d79a6d"/><path d="M39 91q0-19 16-19t17 19Z" fill="#fcd116"/><path d="M37 91h38" stroke="#996e09" stroke-width="3"/>
+                  <rect x="69" y="82" width="7" height="7" rx="2" fill="#fff5a8"/>
+                  <path d="M65 112l21 10" stroke="#d79a6d" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M75 88l94-15-4 38Z" fill="#fff4a3" opacity=".23"/>
+                </g>
+              </defs>
+              <g class="miner-walk miner-one"><use href="#miner-figure"/></g>
+              <g class="miner-walk miner-two"><use href="#miner-figure"/></g>
+              <g class="miner-walk miner-three"><use href="#miner-figure"/></g>
+              <path d="M194 174h114" stroke="#a18e70" stroke-width="5"/>
+            </svg>
+            <button type="button" class="risk-question" id="risk-question">¿Y cómo se pensiona el que corre más riesgo? →</button>
+          </div>
+      </div>
+    </section>
+    <section id="risk-screen" class="risk-screen" hidden aria-label="Pensión especial por actividades de alto riesgo">
+      <h1>Pensión especial de vejez por alto riesgo</h1>
+      <div class="risk-timeline" aria-label="Evolución normativa">
+        <article><strong>28 jul. 2003</strong><b>Decreto Ley 2090</b><span>Entra en vigencia. Cobertura inicial hasta 2014.</span></article>
+        <article><strong>31 dic. 2014</strong><b>Decreto 2655/2014</b><span>Prórroga hasta el 31 de diciembre de 2024.</span></article>
+        <article><strong>31 dic. 2024</strong><b>Fin de la prórroga</b><span>Se preserva la cobertura de quienes ya estaban vinculados.</span></article>
+        <article><strong>24 dic. 2025</strong><b>Decreto 1435/2025</b><span>Continuidad excepcional hasta nueva regulación legal.</span></article>
+        <article class="risk-caution"><strong>21 oct. 2026</strong><b>Medida cautelar</b><span>Suspensión provisional de la ampliación a nuevas vinculaciones, según reporte de la ANDI.</span></article>
+      </div>
+      <div class="risk-reveal-prompt" id="risk-reveal-prompt">
+
+        <div class="risk-reveal-copy"><h2>¿Pero cómo se pensiona entonces?</h2>
+        <button type="button" id="reveal-risk-details" aria-expanded="false" aria-controls="risk-details">Pues miremos <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+      </div>
+      <div class="risk-details" id="risk-details" hidden>
+        <article class="risk-rule">
+          <h2>¿Cómo se pensiona?</h2><p>Régimen de Prima Media · Actividad de alto riesgo prevista en el art. 2.</p>
+          <div class="risk-stats"><div><strong>55</strong><span>años</span></div><div><strong>700</strong><span>semanas especiales</span></div><div><strong>+10</strong><span>puntos de cotización a cargo del empleador</span></div></div>
+          <p>Debe completar el mínimo general de semanas. La edad puede reducirse un año por cada 60 semanas especiales adicionales al mínimo general, hasta los 50 años.</p>
+          <p><b>Transición:</b> 500 semanas especiales al entrar en vigor el decreto, con los demás requisitos aplicables (art. 6).</p>
+          <small>Decreto Ley 2090/2003, arts. 2–6 y 8 · Decreto 2655/2014 · Decreto 1435/2025. <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9193" target="_blank" rel="noopener">Decreto 2090</a> · <a href="https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1435_2025.htm" target="_blank" rel="noopener">Decreto 1435</a> · <a href="https://www.andi.com.co/Uploads/Novedades_laborales_Octubre_2026_Decreto_1435%20%282%29_639287148478112838.pdf" target="_blank" rel="noopener">Reporte cautelar</a></small>
+        </article>
+            <svg class="rest-scene" viewBox="0 0 600 190" role="img" aria-label="Tres obreros sentados descansando junto a sus herramientas">
+              <rect width="600" height="190" rx="16" fill="#eff4f8"/>
+              <path d="M0 158H600V190H0Z" fill="#c7bcaa"/>
+              <defs>
+                <g id="resting-worker">
+                  <ellipse cx="99" cy="169" rx="60" ry="6" fill="#887f70" opacity=".23"/>
+                  <path d="M34 143l13-17 31-1 13 42H33Z" fill="#78838c" stroke="#5a6570" stroke-width="2"/>
+                  <path d="M87 119l34 8 22 34h13m-60-37 4 29 21 13" fill="none" stroke="#23384c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="m73 77 29 3 7 42-29 4Z" fill="#e5a92c"/><path d="M82 81l6 39m10-38 6 36" stroke="#ffe69b" stroke-width="4"/>
+                  <circle cx="86" cy="60" r="14" fill="#d79a6d"/><path d="M68 60q0-18 18-18t18 18Z" fill="#fcd116"/><path d="M65 61h43" stroke="#996e09" stroke-width="3"/>
+                  <path d="m104 91 13 20 15 10m-53-30 11 23 24 5" fill="none" stroke="#d79a6d" stroke-width="7" stroke-linecap="round"/>
+                  <path d="m157 167 23-87" stroke="#93633c" stroke-width="5" stroke-linecap="round"/><path d="m163 79 33 9" stroke="#535d66" stroke-width="7" stroke-linecap="round"/>
+                </g>
+              </defs>
+              <use href="#resting-worker" transform="translate(3 0)"/>
+              <use href="#resting-worker" transform="translate(200 0)"/>
+              <use href="#resting-worker" transform="translate(397 0)"/>
+            </svg>
+      </div>
+      <div class="closing-actions" id="risk-closing-actions" hidden><button type="button" id="download-summary" class="continue-button">↓ Descargar</button><button type="button" id="play-quiz" hidden>Jugar ▶</button></div>
+    </section>
+    <section id="quiz-screen" class="quiz-screen" hidden aria-label="Votación grupal">
+      <div class="quiz-top"><div><small>PENSIÓN ANTICIPADA DE VEJEZ POR ALTO RIESGO · CASO 3</small><h1>Votación en clase</h1></div><div class="quiz-total"><strong id="quiz-total">0</strong><span>Votos</span></div></div>
+      <article class="quiz-question"><small>UNA PREGUNTA · CUATRO OPCIONES</small><h2>¿A qué edad puede pensionarse Ramón?</h2><p>Ramón trabaja en una mina de carbón en socavón subterráneo desde 2012 (vinculado antes del 31 de diciembre de 2024). Suma <b>1.360 semanas totales</b> en Colpensiones, de las cuales <b>760 semanas</b> tienen cotización especial adicional de diez puntos porcentuales, incluidas las últimas 60 semanas cotizadas.</p><p><b>Pregunta:</b> ¿Cuál es la edad mínima a la que Ramón puede pensionarse según el Decreto Ley 2090 de 2003?</p></article>
+      <p class="quiz-instructions">Voten a mano alzada. Pulsa una opción o su letra por cada voto. Puedes registrar varios votos en la misma opción.</p>
+      <div class="quiz-options" id="quiz-options">
+        <button type="button" data-answer="0"><b>A</b><span>53 años</span><span class="vote-count">0</span></button>
+        <button type="button" data-answer="1"><b>B</b><span>54 años</span><span class="vote-count">0</span></button>
+        <button type="button" data-answer="2"><b>C</b><span>50 años</span><span class="vote-count">0</span></button>
+        <button type="button" data-answer="3"><b>D</b><span>55 años</span><span class="vote-count">0</span></button>
+      </div>
+      <div class="quiz-actions"><button type="button" id="undo-vote">Deshacer voto</button><button type="button" id="reset-quiz">Nueva votación</button><button type="button" id="reveal-answer">Revelar resultado</button></div>
+      <div class="quiz-result" id="quiz-result" hidden aria-live="polite"><strong>¡Felicitaciones por participar! 🎉</strong><p>Respuesta correcta: B · 54 años. Ramón supera las 700 semanas especiales. De las 1.360 semanas totales, 60 son especiales y adicionales al mínimo general de 1.300, por lo que se reduce un año de la edad base de 55. Fundamento: artículos 3 y 4 del Decreto Ley 2090 de 2003.</p><p id="vote-summary"></p></div>
+      <div class="confetti" id="quiz-confetti" aria-hidden="true"></div>
+      <div class="quiz-countdown" id="quiz-countdown" hidden role="status" aria-live="polite" aria-atomic="true">
+        <div class="countdown-clock"><span id="countdown-number">3</span></div>
+        <strong>Revelando resultado…</strong>
+      </div>
+    </section>
+    <div class="back-row" id="back-row" hidden>
+      <button type="button" id="back-previous" class="back-button">← Atrás</button>
+    </div>
+  </main>
+
+  <script src="js/special-pensions.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/risk.js"></script>
+  <script src="js/closing.js"></script>
+</body>
+</html>
